@@ -1,6 +1,6 @@
 # Washington Ciocci — Aulas de Trompete Online
 
-Site moderno e responsivo em [Astro](https://astro.build), criado a partir do portfólio de Washington Ciocci , para divulgação de aulas de trompete online.
+Site moderno e responsivo em [Astro](https://astro.build), criado a partir do portfólio de Washington Ciocci (https://sites.google.com/view/washingtontrumpet/home), para divulgação de aulas de trompete online.
 
 ## Como rodar localmente
 

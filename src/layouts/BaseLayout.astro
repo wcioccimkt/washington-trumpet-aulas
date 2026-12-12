@@ -1,0 +1,93 @@
+---
+const {
+  title = 'Aulas de Trompete Online | Washington Ciocci',
+  description = 'Aulas de trompete online com Washington Ciocci, trompetista com 38 anos de trajetória, pedagogo e licenciado em Música. Técnica, leitura, repertório e musicalidade para jovens e adultos, do iniciante ao avançado.',
+  path = '/',
+} = Astro.props;
+const site = Astro.site ?? new URL('https://washington-trumpet-aulas.vercel.app');
+const canonical = new URL(path, site).href;
+const ogImage = new URL('/og-image.svg', site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': `${site.href}#washington-ciocci`,
+      name: 'Washington Ciocci',
+      jobTitle: 'Trompetista e professor de trompete',
+      description,
+      url: canonical,
+      image: new URL('/washington-ciocci.svg', site).href,
+      email: 'washingtonciocci@gmail.com',
+      sameAs: [
+        'https://www.instagram.com/wciocci_music/',
+        'https://sites.google.com/view/washingtontrumpet/home',
+      ],
+      alumniOf: [
+        { '@type': 'CollegeOrUniversity', name: 'Universidade Metodista de São Paulo' },
+        { '@type': 'CollegeOrUniversity', name: 'Universidade Metropolitana de Santos (UNIMES)' },
+      ],
+      knowsAbout: ['Trompete', 'Educação musical', 'Teoria musical', 'Música instrumental brasileira'],
+      address: { '@type': 'PostalAddress', addressLocality: 'Santos', addressRegion: 'SP', addressCountry: 'BR' },
+    },
+    {
+      '@type': 'Course',
+      name: 'Aulas de Trompete Online',
+      description: 'Aulas individuais online de trompete: embocadura, respiração, técnica, leitura musical, repertório e performance, com plano de estudos personalizado.',
+      provider: { '@id': `${site.href}#washington-ciocci` },
+      hasCourseInstance: {
+        '@type': 'CourseInstance',
+        courseMode: 'online',
+        courseWorkload: 'PT1H',
+        instructor: { '@id': `${site.href}#washington-ciocci` },
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'As aulas de trompete são para iniciantes?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. As aulas atendem do iniciante ao avançado, jovens e adultos, com plano de estudos montado conforme o nível e o objetivo de cada aluno.' } },
+        { '@type': 'Question', name: 'Como funcionam as aulas online de trompete?', acceptedAnswer: { '@type': 'Answer', text: 'As aulas são individuais, por videochamada, com exercícios dirigidos, material de apoio e acompanhamento da evolução entre uma aula e outra.' } },
+        { '@type': 'Question', name: 'Preciso ter trompete próprio para começar?', acceptedAnswer: { '@type': 'Answer', text: 'Para as aulas online é importante ter acesso a um trompete para praticar. Na primeira conversa, o professor orienta sobre instrumento e bocal adequados para começar.' } },
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      name: 'Washington Ciocci — Aulas de Trompete Online',
+      url: site.href,
+      inLanguage: 'pt-BR',
+      publisher: { '@id': `${site.href}#washington-ciocci` },
+    },
+  ],
+};
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Washington Ciocci" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Washington Ciocci — Aulas de Trompete" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content="Washington Ciocci — Aulas de Trompete Online" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

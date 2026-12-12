@@ -1,0 +1,133 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+const email = 'washingtonciocci@gmail.com';
+const mailto = `mailto:${email}?subject=${encodeURIComponent('Quero informações sobre aulas de trompete online')}&body=${encodeURIComponent('Olá, Washington! Quero informações sobre as aulas de trompete online.\n\nMeu nome:\nMeu nível atual (iniciante/intermediário/avançado):\nMeu objetivo com o trompete:\n')}`;
+---
+<BaseLayout>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio"><span class="mark">🎺</span> Washington Ciocci</a>
+      <nav class="links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a><a href="#aulas">Aulas online</a><a href="#trajetoria">Trajetória</a><a href="#como-funciona">Como funciona</a><a href="#faq">Dúvidas</a>
+      </nav>
+      <a class="btn btn-gold" href="#contato">Agendar conversa</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">Aulas de trompete online · Santos/SP para todo o Brasil</p>
+        <h1>Aprenda trompete com quem vive o instrumento há <span class="gold">38 anos</span></h1>
+        <p class="lead">Aulas individuais online com Washington Ciocci, trompetista, pedagogo e licenciado em Música. Técnica, leitura, repertório e musicalidade com um plano de estudos feito para o seu nível e o seu objetivo — do primeiro som ao palco.</p>
+        <div class="cta">
+          <a class="btn btn-gold" href={mailto}>Quero começar</a>
+          <a class="btn btn-ghost" href="#aulas">Conhecer as aulas</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>38 anos</b><span>de trajetória profissional</span></div>
+          <div class="stat"><b>Desde 2000</b><span>dedicado à educação musical</span></div>
+          <div class="stat"><b>Online</b><span>jovens e adultos, todo o Brasil</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Perfil do professor">
+        <img src="/washington-ciocci.svg" alt="Foto de Washington Ciocci, trompetista e professor de trompete" width="190" height="190" />
+        <h2>Washington Ciocci</h2>
+        <p>Trompetista · Pedagogo · Licenciado em Música</p>
+        <div class="badges"><span class="badge">Projeto Guri</span><span class="badge">Orquestra Unisantos</span><span class="badge">Escola Simonian</span></div>
+      </aside>
+    </div>
+
+    <section id="sobre">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Sobre o professor</p>
+          <h2 class="title">Formação sólida, palco e sala de aula</h2>
+          <p class="lead">Washington Ciocci é trompetista com 38 anos de trajetória profissional, pedagogo formado pela Universidade Metodista de São Paulo e licenciado em Música pela Universidade Metropolitana de Santos (UNIMES).</p>
+        </div>
+        <div class="grid2">
+          <article class="card"><h3>Formação</h3><p>Iniciou os estudos musicais em bandas escolares e, aos 13 anos, ingressou na tradicional Banda da Cosipa. Em 1988, deu início à carreira profissional em Santos (SP). Aperfeiçoou-se com mestres como Nahor Gomes e Alfredo Eleotério (Lelé) e participou de workshops com nomes como Fernando Dissenha.</p></article>
+          <article class="card"><h3>Palcos</h3><p>Acumulou sólida experiência em diversas formações na Baixada Santista e na capital paulista, incluindo sete anos na Orquestra da Universidade Católica de Santos (Unisantos). Acompanhou grandes expoentes da música brasileira, como César Camargo Mariano, Filó Machado, Zé Rodrix e Cezar &amp; Paulinho, ambos em turnê nacional, Wilson Simoninha e Liriel Domiciano, além da Banda Jazzileira e de grupos como Tirolli e José Simonian e Cia Instrumental.</p></article>
+          <article class="card"><h3>Ensino</h3><p>Paralelamente à carreira artística, dedica-se à educação musical individual e coletiva para jovens e adultos desde 2000. Atuou por oito anos como educador no Projeto Guri.</p></article>
+          <article class="card"><h3>Hoje</h3><p>Leciona trompete na Escola Simonian de Música e atua como educador musical no Educandário Santista (Núcleo Boqueirão – Escola Total) e na AFABAN (Associação de Fanfarras e Bandas da Baixada Santista), em Cubatão/SP.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="aulas">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Aulas online</p>
+          <h2 class="title">O que você desenvolve nas aulas</h2>
+          <p class="lead">Um caminho claro para tocar com som bonito, técnica segura e prazer — sem pular etapas e sem perder tempo com exercícios que não servem para o seu momento.</p>
+        </div>
+        <div class="grid">
+          <article class="card"><div class="icon">🎯</div><h3>Fundamentos</h3><p>Postura, respiração, embocadura e produção do som: a base para tocar com conforto e evoluir sem vícios.</p></article>
+          <article class="card"><div class="icon">🎵</div><h3>Técnica</h3><p>Articulação, flexibilidade, registro, resistência e sonoridade, com exercícios dirigidos e progressivos.</p></article>
+          <article class="card"><div class="icon">📖</div><h3>Leitura musical</h3><p>Leitura rítmica e melódica, teoria aplicada ao instrumento e autonomia para estudar sozinho.</p></article>
+          <article class="card"><div class="icon">🎼</div><h3>Repertório</h3><p>Estudos, peças e músicas do seu interesse — do clássico ao popular brasileiro — escolhidos para o seu nível.</p></article>
+          <article class="card"><div class="icon">🎤</div><h3>Performance</h3><p>Preparação para apresentações, audições, bandas, orquestras e gravações, com atenção à interpretação.</p></article>
+          <article class="card"><div class="icon">🧭</div><h3>Plano personalizado</h3><p>Metas claras, rotina de estudo realista e acompanhamento da evolução entre uma aula e outra.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trajetoria">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">Trajetória</p><h2 class="title">Uma vida dedicada à música</h2></div>
+        <div class="timeline">
+          <div><b>Bandas escolares e Banda da Cosipa</b><p>Primeiros estudos musicais e ingresso, aos 13 anos, na tradicional Banda da Cosipa.</p></div>
+          <div><b>1988 — Início da carreira profissional</b><p>Começo da atuação profissional em Santos (SP), com aperfeiçoamento junto a mestres como Nahor Gomes e Alfredo Eleotério (Lelé).</p></div>
+          <div><b>Orquestra da Unisantos</b><p>Sete anos de atuação na Orquestra da Universidade Católica de Santos, além de formações na Baixada Santista e em São Paulo.</p></div>
+          <div><b>Grandes palcos</b><p>Acompanhamento de artistas como César Camargo Mariano, Filó Machado, Zé Rodrix, Cezar &amp; Paulinho, Wilson Simoninha e Liriel Domiciano.</p></div>
+          <div><b>Desde 2000 — Educação musical</b><p>Ensino individual e coletivo para jovens e adultos, com oito anos como educador no Projeto Guri.</p></div>
+          <div><b>Hoje</b><p>Professor de trompete na Escola Simonian de Música e educador musical no Educandário Santista e na AFABAN, em Cubatão/SP — e agora também online, para todo o Brasil.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">Como funciona</p><h2 class="title">Começar é simples</h2></div>
+        <div class="grid steps">
+          <article class="card step"><h3>Conversa inicial</h3><p>Você conta seu nível, sua experiência e seu objetivo. Se ainda não tem instrumento, recebe orientação para escolher trompete e bocal.</p></article>
+          <article class="card step"><h3>Plano de estudos</h3><p>Montamos juntos um plano com metas, repertório e rotina de prática adequada ao seu tempo disponível.</p></article>
+          <article class="card step"><h3>Aulas ao vivo</h3><p>Aulas individuais por videochamada, com exercícios dirigidos, material de apoio e acompanhamento contínuo da evolução.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">Dúvidas frequentes</p><h2 class="title">Perguntas e respostas</h2></div>
+        <details><summary>As aulas são para iniciantes?</summary><p>Sim. As aulas atendem do iniciante ao avançado, jovens e adultos, com plano de estudos montado conforme o nível e o objetivo de cada aluno.</p></details>
+        <details><summary>Como funcionam as aulas online?</summary><p>As aulas são individuais, por videochamada, com exercícios dirigidos, material de apoio e acompanhamento da evolução entre uma aula e outra.</p></details>
+        <details><summary>Preciso ter trompete próprio para começar?</summary><p>Para as aulas online é importante ter acesso a um trompete para praticar. Na primeira conversa, você recebe orientação sobre instrumento e bocal adequados para começar.</p></details>
+        <details><summary>Quais são os valores e horários?</summary><p>Valores, pacotes e horários são combinados na conversa inicial, conforme a frequência desejada. Envie um e-mail para <a href={`mailto:${email}`}>{email}</a> e retornaremos com as opções.</p></details>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="wrap">
+        <div class="contact">
+          <p class="eyebrow">Vamos tocar?</p>
+          <h2 class="title">Agende sua conversa inicial</h2>
+          <p class="lead" style="margin-inline:auto">Conte seu nível e seu objetivo com o trompete. Você recebe as opções de horários e valores e o melhor caminho para começar.</p>
+          <div class="cta" style="justify-content:center">
+            <a class="btn btn-gold" href={mailto}>Enviar e-mail</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/wciocci_music/" target="_blank" rel="noopener">Instagram @wciocci_music</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div><strong>Washington Ciocci</strong><br />Aulas de trompete online · Santos/SP, Brasil<br /><a href={`mailto:${email}`}>{email}</a></div>
+      <div><a href="https://sites.google.com/view/washingtontrumpet/home" target="_blank" rel="noopener">Portfólio completo</a><br /><a href="https://www.instagram.com/wciocci_music/" target="_blank" rel="noopener">Instagram</a></div>
+      <div>© {new Date().getFullYear()} Washington Ciocci.<br />Todos os direitos reservados.</div>
+    </div>
+  </footer>
+</BaseLayout>

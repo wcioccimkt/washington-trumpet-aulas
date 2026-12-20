@@ -26,9 +26,6 @@ npm run deploy:cloudflare
 
 A configuração está em `wrangler.jsonc` (assets estáticos da pasta `dist`).
 
-## Deploy na Vercel (gratuito)
-
-Importe este repositório na Vercel. A configuração em `vercel.json` já define framework Astro, comando de build e pasta de saída. Cada push na branch principal gera um novo deploy.
 
 ## SEO
 
@@ -37,4 +34,4 @@ Importe este repositório na Vercel. A configuração em `vercel.json` já defin
 - Sitemap automático (`@astrojs/sitemap`) e `robots.txt`
 - HTML semântico, responsivo e rápido (Astro gera HTML estático)
 
-> Ao definir o domínio final, atualize o campo `site` em `astro.config.mjs` e a linha `Sitemap:` em `public/robots.txt`.
+> Endereço atual: https://washington-trumpet-aulas.clarinsantista.workers.dev (Cloudflare). Ao definir um domínio final, atualize o campo `site` em `astro.config.mjs` e a linha `Sitemap:` em `public/robots.txt`.

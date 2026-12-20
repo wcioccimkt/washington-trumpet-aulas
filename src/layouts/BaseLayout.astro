@@ -4,7 +4,7 @@ const {
   description = 'Aulas de trompete online com Washington Ciocci, 38 anos de trajetória. Técnica, leitura e repertório, do iniciante ao avançado, para todo o Brasil.',
   path = '/',
 } = Astro.props;
-const site = Astro.site ?? new URL('https://washington-trumpet-aulas.vercel.app');
+const site = Astro.site ?? new URL('https://washington-trumpet-aulas.clarinsantista.workers.dev');
 const canonical = new URL(path, site).href;
 const ogImage = new URL('/og-image.svg', site).href;
 const jsonLd = {

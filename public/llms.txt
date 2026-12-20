@@ -11,7 +11,7 @@
 
 ## Links
 
-- [Página principal](https://washington-trumpet-aulas.vercel.app/): apresentação, aulas, trajetória, como funciona e dúvidas frequentes
+- [Página principal](https://washington-trumpet-aulas.clarinsantista.workers.dev/): apresentação, aulas, trajetória, como funciona e dúvidas frequentes
 - [Agendar aula pelo WhatsApp](https://wa.me/5513991910715): contato direto para agendar
 - [Instagram](https://www.instagram.com/wciocci_music/): perfil do professor
 - [Portfólio](https://sites.google.com/view/washingtontrumpet/home): trajetória completa

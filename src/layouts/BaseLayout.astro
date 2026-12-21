@@ -73,7 +73,12 @@ const jsonLd = {
     <meta name="theme-color" content="#0b1020" />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Aulas Trompete" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Washington Ciocci — Aulas de Trompete" />
@@ -90,5 +95,6 @@ const jsonLd = {
   </head>
   <body>
     <slot />
+    <script src="/pwa.js" defer></script>
   </body>
 </html>
